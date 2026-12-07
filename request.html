@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Request an Arrangement · Nanas Flowers</title>
+<meta name="description" content="Request a flower arrangement from Nanas Flowers: choose the arrangement, colors and delivery, add a card message, and get a confirmed quote.">
+<meta property="og:title" content="Nanas Flowers">
+<meta property="og:description" content="Handmade bouquets, gifts, and event florals. See pricing and send a request.">
+<meta property="og:image" content="garden-bouquet.jpg">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23111111'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23fff' font-family='Georgia'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Nanas <span>Flowers</span></a>
+    <nav class="titles" id="titles" aria-label="Sections">
+      <a href="index.html#bouquets">Bouquets</a>
+      <a href="index.html#gifts">Gifts</a>
+      <a href="index.html#vases">Vases &amp; Holidays</a>
+      <a href="index.html#weddings">Weddings</a>
+      <a href="index.html#special">Events</a>
+      <a href="index.html#sympathy">Sympathy</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="bar-actions">
+      <a class="btn btn-primary btn-small" href="request.html" aria-current="page">Request</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero req-hero">
+    <div class="wrap">
+      <p class="eyebrow">Request an arrangement</p>
+      <h1>Let's make something beautiful.</h1>
+      <p class="lede">Five short steps, about 3 minutes. Nothing is charged until we confirm your quote with you.</p>
+    </div>
+  </section>
+
+  <section class="wizard">
+    <div class="wrap wiz-layout">
+      <aside class="wiz-side" aria-label="Your progress">
+        <ol class="wiz-steps" id="wiz-steps">
+          <li data-go="1"><b>The arrangement</b><span>Type, size, occasion</span></li>
+          <li data-go="2"><b>Your style</b><span>Colors and flowers</span></li>
+          <li data-go="3"><b>Pickup or delivery</b><span>Date and recipient</span></li>
+          <li data-go="4"><b>Card &amp; contact</b><span>Message and your details</span></li>
+          <li data-go="5"><b>Review &amp; send</b><span>Check it over</span></li>
+        </ol>
+        <div class="estimate" aria-live="polite">
+          <p class="eyebrow">Estimated starting total</p>
+          <p class="est-total" id="est-total">—</p>
+          <ul class="est-lines" id="est-lines"></ul>
+          <p class="est-note">An estimate from our listed prices. We confirm the final quote with you before anything is charged.</p>
+        </div>
+        <p class="side-help">Questions? Call or text <a data-site="phone" data-tel href="contact.html">(555) 555-0142</a></p>
+      </aside>
+
+      <div id="rq-slot">
+        <form class="order-form wiz" id="rq-form" novalidate>
+          <div class="wiz-bar" aria-hidden="true"><span id="wiz-fill"></span></div>
+          <p class="wiz-count" id="wiz-count">Step 1 of 5</p>
+
+          <!-- STEP 1 -->
+          <fieldset class="step" data-step="1">
+            <legend><h2>What would you like?</h2></legend>
+            <div class="field">
+              <span class="label" id="lbl-type">Arrangement type</span>
+              <div class="opt-grid" id="rq-types" role="radiogroup" aria-labelledby="lbl-type"></div>
+              <p class="hint-line">Planning a wedding, shower or party? Use the <a href="index.html#plan">event planner</a> instead.</p>
+            </div>
+            <div class="row">
+              <div class="field"><label for="rq-item">Size or item</label><select id="rq-item"></select></div>
+              <div class="field"><label for="rq-qty">How many</label><input id="rq-qty" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
+            </div>
+            <div class="field">
+              <span class="label" id="lbl-occ">What's the occasion?</span>
+              <div class="chips" id="rq-occasion" role="radiogroup" aria-labelledby="lbl-occ"></div>
+            </div>
+            <div class="field"><label for="rq-budget">Your budget for the flowers</label>
+              <select id="rq-budget">
+                <option>The listed price is fine</option>
+                <option>Under $50</option><option>$50–$75</option><option>$75–$100</option><option>$100–$150</option><option>$150–$250</option><option>$250+</option>
+              </select></div>
+          </fieldset>
+
+          <!-- STEP 2 -->
+          <fieldset class="step" data-step="2" hidden>
+            <legend><h2>Your style</h2></legend>
+            <div class="field">
+              <span class="label" id="lbl-col">Color palette <span class="hint">(pick any)</span></span>
+              <div class="swatches" id="rq-colors" aria-labelledby="lbl-col"></div>
+            </div>
+            <div class="field">
+              <span class="label" id="lbl-style">Look and feel</span>
+              <div class="chips" id="rq-style" role="radiogroup" aria-labelledby="lbl-style"></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="rq-love">Flowers you love <span class="hint">(optional)</span></label><input id="rq-love" placeholder="Peonies, sunflowers, ranunculus…"></div>
+              <div class="field"><label for="rq-avoid">Flowers to avoid or allergies <span class="hint">(optional)</span></label><input id="rq-avoid" placeholder="Lilies (cat at home), carnations…"></div>
+            </div>
+            <label class="check"><input type="checkbox" id="rq-lowscent"> Keep it low-scent, for a hospital, office or someone sensitive to fragrance</label>
+            <div class="field"><label for="rq-inspo">Inspiration link <span class="hint">(optional: Pinterest, Instagram, any photo link)</span></label><input id="rq-inspo" type="url" inputmode="url" placeholder="https://"></div>
+            <div class="field">
+              <span class="label" id="lbl-sub">If a flower isn't available that day</span>
+              <div class="chips" role="radiogroup" aria-labelledby="lbl-sub">
+                <label><input type="radio" name="rq-sub" value="Florist may substitute similar flowers of equal value" checked> Substitute something similar</label>
+                <label><input type="radio" name="rq-sub" value="Please check with me before substituting"> Check with me first</label>
+              </div>
+            </div>
+            <fieldset class="field"><legend class="label">Add-ons <span class="hint">(optional)</span></legend><div class="chips" id="rq-addons"></div></fieldset>
+          </fieldset>
+
+          <!-- STEP 3 -->
+          <fieldset class="step" data-step="3" hidden>
+            <legend><h2>Pickup or delivery</h2></legend>
+            <div class="row">
+              <div class="field"><label for="rq-date">Date needed</label><input id="rq-date" type="date" required></div>
+              <div class="field"><label for="rq-time">Time</label>
+                <select id="rq-time"><option>Anytime that day</option><option>Morning (9am–12pm)</option><option>Midday (12–3pm)</option><option>Afternoon (3–5pm)</option><option>A specific time (add it in the notes)</option></select></div>
+            </div>
+            <div class="field">
+              <span class="label" id="lbl-ful">How will it get there?</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lbl-ful">
+                <label><input type="radio" name="rq-ful" value="Pickup" checked><span><b>Studio pickup</b>Free</span></label>
+                <label><input type="radio" name="rq-ful" value="Delivery"><span><b>Delivery</b>From $10, within 25 miles</span></label>
+              </div>
+            </div>
+            <div id="rq-delivery" class="sub-panel" hidden>
+              <div class="row">
+                <div class="field"><label for="rq-rname">Recipient's name</label><input id="rq-rname" autocomplete="off"></div>
+                <div class="field"><label for="rq-rphone">Recipient's phone <span class="hint">(helps the driver)</span></label><input id="rq-rphone" type="tel" autocomplete="off"></div>
+              </div>
+              <div class="field"><label for="rq-addr">Delivery address</label><input id="rq-addr" autocomplete="off" placeholder="Street, city, ZIP"></div>
+              <div class="row">
+                <div class="field"><label for="rq-loc">Location type</label>
+                  <select id="rq-loc"><option>Home</option><option>Business or office</option><option>Hospital</option><option>Funeral home or church</option><option>School</option><option>Other</option></select></div>
+                <div class="field"><label for="rq-dist">Distance from our studio</label>
+                  <select id="rq-dist"><option value="10">Within 5 miles (+$10)</option><option value="18">5–15 miles (+$18)</option><option value="28">15–25 miles (+$28)</option><option value="0">Not sure</option></select></div>
+              </div>
+              <div class="field" id="rq-service-wrap" hidden><label for="rq-service">Service name and start time</label><input id="rq-service" placeholder="Smith memorial, 11am, Room B"></div>
+              <div class="field"><label for="rq-dnotes">Delivery notes <span class="hint">(optional)</span></label><input id="rq-dnotes" placeholder="Gate code, room number, leave at front desk…"></div>
+              <label class="check"><input type="checkbox" id="rq-surprise"> It's a surprise. Please don't call the recipient ahead of time.</label>
+            </div>
+          </fieldset>
+
+          <!-- STEP 4 -->
+          <fieldset class="step" data-step="4" hidden>
+            <legend><h2>Card and contact</h2></legend>
+            <div class="field"><label for="rq-card">Card message <span class="hint">(we hand-write it)</span></label>
+              <textarea id="rq-card" maxlength="250" placeholder="Happy birthday, Mom! Love you always."></textarea>
+              <p class="counter"><span id="rq-card-n">0</span> / 250</p></div>
+            <div class="row">
+              <div class="field"><label for="rq-from">Sign the card from</label><input id="rq-from" placeholder="Love, Sam and the kids"></div>
+              <div class="field field-end"><label class="check"><input type="checkbox" id="rq-nocard"> No card needed</label></div>
+            </div>
+            <hr class="rule">
+            <div class="row">
+              <div class="field"><label for="rq-name">Your name</label><input id="rq-name" autocomplete="name" required></div>
+              <div class="field"><label for="rq-pref">Best way to reach you</label><select id="rq-pref"><option>Text</option><option>Call</option><option>Email</option></select></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="rq-phone">Your phone</label><input id="rq-phone" type="tel" autocomplete="tel"></div>
+              <div class="field"><label for="rq-email">Your email</label><input id="rq-email" type="email" autocomplete="email"></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="rq-heard">How did you hear about us? <span class="hint">(optional)</span></label>
+                <select id="rq-heard"><option value="">Choose one</option><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friend or family</option><option>I've ordered before</option><option>Other</option></select></div>
+              <div class="field"><label for="rq-notes">Anything else? <span class="hint">(optional)</span></label><input id="rq-notes" placeholder="Anything we should know"></div>
+            </div>
+          </fieldset>
+
+          <!-- STEP 5 -->
+          <fieldset class="step" data-step="5" hidden>
+            <legend><h2>Review your request</h2></legend>
+            <p class="muted">Check the details, then send. Tap Edit to change any section.</p>
+            <div id="rq-review" class="review"></div>
+          </fieldset>
+
+          <p class="err" id="rq-err" role="alert" hidden></p>
+          <div class="wiz-nav">
+            <button class="btn btn-ghost" type="button" id="rq-back" hidden>Back</button>
+            <button class="btn btn-primary" type="button" id="rq-next">Next: Your style</button>
+            <button class="btn btn-primary" type="submit" id="rq-send" hidden>Send request</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-cols">
+    <div>
+      <a class="brand" href="index.html">Nanas <span>Flowers</span></a>
+      <p>Handmade bouquets, gifts and event florals.</p>
+      <p data-site="city">Your City, ST</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a data-site="email" data-mailto href="contact.html">hello@nanasflowers.com</a></li>
+        <li><a data-site="phone" data-tel href="contact.html">(555) 555-0142</a></li>
+        <li data-site="hours">Tue–Sat · 9am–5pm</li>
+        <li><a data-site-href="instagram" href="#" hidden>Instagram</a></li>
+        <li><a data-site-href="facebook" href="#" hidden>Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="request.html">Request an arrangement</a></li>
+        <li><a href="index.html#plan">Plan an event</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html#newsletter">Newsletter</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base"><span>© <span data-year>2026</span> Nanas Flowers</span><span>Prices are starting points; final quotes confirmed per order.</span></div>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="settings.js"></script>
+<script src="main.js"></script>
+<script src="request.js"></script>
+</body>
+</html>
