@@ -1,5 +1,5 @@
 /* Nanas Flowers site script. Your contact details and form settings live in settings.js. */
-const SITE = Object.assign({ email:"", phone:"", city:"", hours:"", serviceArea:"", instagram:"", facebook:"", formspreeId:"", kitFormAction:"" }, window.SITE || {});
+const SITE = Object.assign({ email:"", phone:"", city:"", hours:"", hoursNote:"", serviceArea:"", instagram:"", facebook:"", formspreeId:"", kitFormAction:"" }, window.SITE || {});
 const THUMBS = { "Wraps":"thumb-wraps.jpg", "Vase Arrangements":"thumb-vase.jpg", "Weddings":"thumb-weddings.jpg", "Funerals":"thumb-sympathy.jpg", "Special Events":"thumb-events.jpg", "Holidays":"thumb-holidays.jpg" };
 
 const CATS = [
@@ -166,7 +166,7 @@ let toastT; function toast(m){ const t=$("#toast"); t.textContent=m; t.hidden=fa
 /* ---------- contact details from settings.js ---------- */
 (function(){
   const digits = p => String(p).replace(/[^\d+]/g,"");
-  document.querySelectorAll("[data-site]").forEach(el=>{ const v = SITE[el.dataset.site]; if(!v) return; if(el.dataset.site==="email") el.innerHTML = esc(v).replace("@","@<wbr>"); else el.textContent = v; });
+  document.querySelectorAll("[data-site]").forEach(el=>{ const v = SITE[el.dataset.site]; if(el.dataset.site==="hoursNote" && !v){ el.hidden = true; return; } if(!v) return; if(el.dataset.site==="email") el.innerHTML = esc(v).replace("@","@<wbr>"); else el.textContent = v; });
   document.querySelectorAll("[data-mailto]").forEach(el=>{ if(SITE.email) el.href = "mailto:"+SITE.email; });
   document.querySelectorAll("[data-tel]").forEach(el=>{ if(SITE.phone) el.href = "tel:"+digits(SITE.phone); });
   document.querySelectorAll("[data-sms]").forEach(el=>{ if(SITE.phone) el.href = "sms:"+digits(SITE.phone); });

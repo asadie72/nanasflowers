@@ -10,6 +10,9 @@ Every file sits in this one folder, with no subfolders, so uploading to GitHub i
 | `index.html` | The home page: arrangements, pricing, event planning, order form |
 | `request.html` | The step-by-step request form customers fill out |
 | `request.js` | How the request form works and sends |
+| `gallery.html` | The Gallery page: rotating ring and every photo |
+| `gallery.js` | How the gallery works. To add photos, see the note at the top |
+| `gallery-01.jpg` … `gallery-62.jpg` | The gallery photos |
 | `contact.html` | The contact page: email, phone, hours, message form |
 | `thanks.html` | Shown after someone signs up for the newsletter through Kit |
 | `style.css` | Colors, fonts and layout |

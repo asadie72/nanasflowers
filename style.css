@@ -553,3 +553,56 @@ section.work .wrap{padding-block:8px 56px}
 /* after removing gift bags, add-ons and novelties */
 .opt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .menu-grid > .cat:last-child:nth-child(odd){grid-column:1 / -1}
+
+/* ---- gallery page ---- */
+.gal-hero .wrap{padding-block:40px 0}
+.gal-hero h1{max-width:none;font-size:clamp(38px,5vw,64px)}
+.gal-hero .lede{margin-top:12px}
+.gal-hero h1 em{font-style:italic;background:linear-gradient(transparent 62%,var(--pink) 62%,var(--pink) 92%,transparent 92%);padding-inline:4px}
+.ring-sec{overflow:hidden;padding-block:8px 8px}
+.ring-stage{position:relative;height:360px;perspective:1600px;perspective-origin:50% 38%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.ring-stage:active{cursor:grabbing}
+.ring{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.ring-panel{position:absolute;width:200px;height:200px;left:-100px;top:-100px;padding:0;border:4px solid var(--sun);border-radius:6px;background:transparent;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;cursor:pointer;box-shadow:none}
+.ring-panel img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}
+.ring-controls{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;padding-block:4px 40px}
+.ring-btn{min-width:44px;height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font-weight:600;font-size:15px}
+.ring-btn:hover{background:var(--pink)}
+.ring-play{min-width:92px;background:var(--ink);color:var(--bg)}
+.ring-play:hover{background:var(--muted);color:var(--bg)}
+.ring-hint{width:100%;text-align:center;font-size:13px;color:var(--muted)}
+
+.grid-sec{background:var(--paper);border-top:1px solid var(--line)}
+.grid-sec .wrap{padding-block:56px}
+.g-grid{columns:4 220px;column-gap:14px}
+.g-item{display:block;width:100%;margin:0 0 14px;break-inside:avoid;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#FFFFFF;cursor:zoom-in;transition:border-color .2s}
+.g-item img{display:block;width:100%;height:auto}
+.g-item:hover{border-color:var(--ink)}
+.gal-cta{background:var(--green)}
+.gal-cta .wrap{padding-block:56px;text-align:center;display:grid;justify-items:center;gap:12px}
+.gal-cta h2{font-size:clamp(30px,4vw,44px)}
+.gal-cta p{color:var(--muted);max-width:52ch}
+.gal-cta .cta-row{justify-content:center;margin-top:8px}
+
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(8,8,8,.93);display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.lb-fig{margin:0;display:grid;justify-items:center;gap:10px;min-width:0}
+.lb-fig img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;border-radius:10px;background:#FFFFFF}
+.lb-fig figcaption{font-family:var(--mono);font-size:13px;color:#DDDDDD}
+.lb-btn{width:48px;height:48px;border-radius:50%;border:0;background:#FFFFFF;color:#111111;font-size:22px;line-height:1;display:grid;place-items:center;justify-self:center}
+.lb-btn:hover{background:#F8D7E1}
+.lb-close{position:absolute;top:max(16px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+body.lb-open{overflow:hidden}
+
+@media (max-width:640px){
+  .ring-stage{height:260px;perspective:1000px}
+  .ring-panel{width:132px;height:132px;left:-66px;top:-66px;border-width:3px}
+  .g-grid{columns:2;column-gap:10px}
+  .g-item{margin-bottom:10px}
+  .lightbox{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;gap:14px}
+  .lb-fig{grid-column:1 / -1;grid-row:1}
+  .lb-prev{grid-row:2;grid-column:1}
+  .lb-next{grid-row:2;grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){.g-item{transition:none}}
+
+.text-link{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:3px}
