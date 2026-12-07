@@ -549,3 +549,7 @@ section.work .wrap{padding-block:8px 56px}
 .shot span{position:static;padding:0;background:none;color:var(--muted);font-size:13px}
 .shot span b{color:var(--ink);font-size:19px}
 @media (max-width:860px){ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px} }
+
+/* after removing gift bags, add-ons and novelties */
+.opt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.menu-grid > .cat:last-child:nth-child(odd){grid-column:1 / -1}

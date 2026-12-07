@@ -2,7 +2,7 @@
 (function(){
   const form = $("#rq-form"); if(!form) return;
 
-  const TYPES = ["Wraps","Vase Arrangements","Gift Bags","Novelties","Holidays","Funerals"];
+  const TYPES = ["Wraps","Vase Arrangements","Holidays","Funerals"];
   const TYPE_LABEL = { "Wraps":"Wrapped bouquet", "Vase Arrangements":"Vase arrangement", "Gift Bags":"Gift bag", "Novelties":"Novelty piece", "Holidays":"Holiday arrangement", "Funerals":"Sympathy & funeral" };
   const OCCASIONS = ["Birthday","Anniversary","Love & romance","Thank you","Congratulations","Get well","New baby","Sympathy","Just because","Holiday","Other"];
   const COLORS = [
@@ -31,7 +31,6 @@
   $("#rq-occasion").innerHTML = OCCASIONS.map((o,i) => `<label><input type="radio" name="rq-occ" value="${esc(o)}" id="rqo-${i}"> ${esc(o)}</label>`).join("");
   $("#rq-colors").innerHTML = COLORS.map(([n,g],i) => `<label class="sw"><input type="checkbox" value="${esc(n)}" id="rqc-${i}"><span class="dot" style="background:${g}"></span><span>${esc(n)}</span></label>`).join("");
   $("#rq-style").innerHTML = STYLES.map((s,i) => `<label><input type="radio" name="rq-style" value="${esc(s)}" id="rqs-${i}"${i===STYLES.length-1?" checked":""}> ${esc(s)}</label>`).join("");
-  $("#rq-addons").innerHTML = cat("Add-ons").items.map(([n,,p],i) => `<label><input type="checkbox" value="${esc(n)}" data-price="${priceOf(p)||0}" id="rqa-${i}"> ${esc(n)} <span class="hint">${esc(p)}</span></label>`).join("");
 
   const typeVal = () => (form.querySelector('input[name="rq-type"]:checked')||{}).value || "";
   const radio = name => (form.querySelector(`input[name="${name}"]:checked`)||{}).value || "";
@@ -48,7 +47,7 @@
   }
   $("#rq-types").addEventListener("change", () => { fillItems(); updateEstimate(); clearErr(); });
 
-  /* preselect from the link, e.g. request.html#gift-bags */
+  /* preselect from the link, e.g. request.html#vase-arrangements */
   const pre = TYPES.find(id => slug(id) === location.hash.slice(1));
   if(pre){ form.querySelector(`input[name="rq-type"][value="${pre}"]`).checked = true; }
   fillItems();
@@ -165,7 +164,7 @@
     const e = estimate();
     return [
       [1, "The arrangement", [["Type", TYPE_LABEL[r.type]||r.type], ["Item", r.item + (r.quantity > 1 ? " × "+r.quantity : "")], ["Occasion", r.occasion], ["Budget", r.budget]]],
-      [2, "Style", [["Colors", r.colors.join(", ") || "Florist's choice"], ["Look", r.style], ["Loves", r.love], ["Avoid", r.avoid], ["Low-scent", r.lowScent ? "Yes" : ""], ["Inspiration", r.inspiration], ["Substitutions", r.substitutions], ["Add-ons", r.addons.join(", ") || "None"]]],
+      [2, "Style", [["Colors", r.colors.join(", ") || "Florist's choice"], ["Look", r.style], ["Loves", r.love], ["Avoid", r.avoid], ["Low-scent", r.lowScent ? "Yes" : ""], ["Inspiration", r.inspiration], ["Substitutions", r.substitutions]]],
       [3, r.fulfillment === "Delivery" ? "Delivery" : "Pickup", [["Date", fmtDate(r.date)], ["Time", r.time], ["How", r.fulfillment], ["Recipient", r.recipient], ["Recipient phone", r.recipientPhone], ["Address", r.address], ["Location", r.locationType], ["Distance", r.distance], ["Service", r.service], ["Notes", r.deliveryNotes], ["Surprise", r.surprise ? "Yes, don't call ahead" : ""]]],
       [4, "Card & contact", [["Card", r.noCard ? "No card" : (r.card || "Blank card")], ["From", r.cardFrom], ["Your name", r.name], ["Phone", r.phone], ["Email", r.email], ["Prefers", r.prefContact], ["Heard via", r.heard], ["Notes", r.notes]]],
       [0, "Estimate", [["Starting total", e.total ? money(e.total) + (e.quoted ? " plus quoted items" : "") : "Quoted for you"]]],

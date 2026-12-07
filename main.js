@@ -1,18 +1,12 @@
 /* Nanas Flowers site script. Your contact details and form settings live in settings.js. */
 const SITE = Object.assign({ email:"", phone:"", city:"", hours:"", serviceArea:"", instagram:"", facebook:"", formspreeId:"", kitFormAction:"" }, window.SITE || {});
-const THUMBS = { "Wraps":"thumb-wraps.jpg", "Vase Arrangements":"thumb-vase.jpg", "Novelties":"thumb-novelty.jpg", "Gift Bags":"thumb-gift-bag.jpg", "Weddings":"thumb-weddings.jpg", "Funerals":"thumb-sympathy.jpg", "Special Events":"thumb-events.jpg", "Holidays":"thumb-holidays.jpg" };
+const THUMBS = { "Wraps":"thumb-wraps.jpg", "Vase Arrangements":"thumb-vase.jpg", "Weddings":"thumb-weddings.jpg", "Funerals":"thumb-sympathy.jpg", "Special Events":"thumb-events.jpg", "Holidays":"thumb-holidays.jpg" };
 
 const CATS = [
   {id:"Wraps", lane:"order", blurb:"Hand-tied bouquets wrapped in paper and ribbon. Ready to hand over.",
     items:[["Petite wrap","8–10 stems","$35"],["Classic wrap","15–18 stems","$55"],["Lush wrap","25+ stems, premium blooms","$85"],["Dozen roses, wrapped","12 long-stem roses","$75"]]},
   {id:"Vase Arrangements", lane:"order", blurb:"Designed in glass or ceramic. Vase included and yours to keep.",
     items:[["Bud vase","3–5 stems","$28"],["Classic vase","Medium, mixed seasonal","$65"],["Statement vase","Large, tall and full","$120"],["Low centerpiece","Table height, for dining","$75"]]},
-  {id:"Novelties", lane:"order", blurb:"Small, playful pieces that make a gift feel personal.",
-    items:[["Teacup or mug arrangement","Keepsake cup included","$40"],["Single preserved rose in dome","Lasts a year or more","$45"],["Hat box arrangement","Round box, packed full","$75"],["Flower crown","Fresh or dried","$55"]]},
-  {id:"Gift Bags", lane:"order", blurb:"A mini bouquet packed with treats. Built for birthdays and thank-yous.",
-    items:[["Petite gift bag","Mini bouquet + chocolate","$45"],["Self-care bag","Bouquet, candle, bath soak","$70"],["Deluxe gift bag","Classic wrap + 3 curated gifts","$110"]]},
-  {id:"Add-ons", lane:"order", blurb:"Add to any order. Select them on the request form.",
-    items:[["Greeting card","Handwritten message","$5"],["Mylar balloon","","$8"],["Chocolates","6 pc box","$12"],["Plush animal","","$15"],["Soy candle","8 oz","$18"],["Vase upgrade","Premium glass or ceramic","$20"]]},
   {id:"Weddings", lane:"event", blurb:"Full-service wedding florals, from personal flowers to ceremony installs.",
     items:[["Bridal bouquet","","from $175"],["Bridesmaid bouquet","","from $65"],["Boutonniere","","$18"],["Corsage","Wrist or pin","$30"],["Reception centerpiece","each","from $55"],["Ceremony arch","Installed","from $450"]]},
   {id:"Funerals", lane:"event", blurb:"Sympathy pieces handled with care, delivered to the home or service.",
