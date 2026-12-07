@@ -20,7 +20,7 @@ window.SITE = {
   hours: "Mon–Sat · 9am–5pm (After hours may very. If you have a need after hours, please text us for faster service.)",
 
   // Delivery or service area.
-  serviceArea: "Local delivery up to 25 miles · free studio pickup",
+  serviceArea: "Local delivery up to 50 miles · free pickup",
 
   // Optional: full links to your social pages. Leave "" to hide them.
   instagram: "",
