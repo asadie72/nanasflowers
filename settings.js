@@ -8,19 +8,19 @@
 
 window.SITE = {
   // Your business email. Shown on the Contact page and in the footer.
-  email: "hello@nanasflowers.com",
+  email: "sadie@nanasflowers.com",
 
   // Your business phone number, written the way you want it shown.
-  phone: "(555) 555-0142",
+  phone: "(801) 691-6055",
 
   // City and state shown at the top of the site and in the footer.
-  city: "Your City, ST",
+  city: "Lindon, Utah, 84042",
 
   // Studio hours.
-  hours: "Tue–Sat · 9am–5pm",
+  hours: "Mon–Sat · 9am–5pm (After Hours may vary)",
 
   // Delivery or service area.
-  serviceArea: "Local delivery up to 25 miles · free studio pickup",
+  serviceArea: "Local delivery up to 50 miles · free pickup",
 
   // Optional: full links to your social pages. Leave "" to hide them.
   instagram: "",
