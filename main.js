@@ -16,7 +16,7 @@ const CATS = [
   {id:"Delivery", lane:"order", blurb:"Delivered by us, not a third party. Rates by distance from the studio.",
     items:[["Studio pickup","","Free"],["Within 5 mi","","$10"],["5–15 mi","","$18"],["15–25 mi","","$28"],["Same-day rush","Ordered before noon","+$15"]]},
   {id:"Holidays", lane:"order", blurb:"Seasonal collections. Holidays sell out, so order a week ahead.",
-    items:[["Valentine's dozen roses","","$95"],["Mother's Day vase","","$65"],["Easter basket arrangement","","$50"],["Thanksgiving centerpiece","","$70"],["Christmas centerpiece","With candle","$70"]]},
+    items:[["Valentine's dozen roses","","$180"],["Mother's Day vase","","$65"],["Easter basket arrangement","","$50"],["Thanksgiving centerpiece","","$70"],["Christmas centerpiece","With candle","$70"]]},
 ];
 const PIECES = ["Bridal / personal flowers","Bouquets","Boutonnieres & corsages","Centerpieces","Ceremony arch or arbor","Aisle & entry pieces","Sympathy pieces","Cake flowers","Delivery & setup"];
 const STATUSES = [["new","New"],["quoted","Quoted"],["confirmed","Confirmed"],["done","Fulfilled"],["declined","Declined"]];

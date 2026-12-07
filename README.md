@@ -10,6 +10,8 @@ Every file sits in this one folder, with no subfolders, so uploading to GitHub i
 | `index.html` | The home page: arrangements, pricing, event planning, order form |
 | `request.html` | The step-by-step request form customers fill out |
 | `request.js` | How the request form works and sends |
+| `photos.js` | The list of gallery photos with their captions and which home-page carousels they appear in |
+| `carousel.js` | How the rotating photo carousels work |
 | `gallery.html` | The Gallery page: rotating ring and every photo |
 | `gallery.js` | How the gallery works. To add photos, see the note at the top |
 | `gallery-01.jpg` … `gallery-62.jpg` | The gallery photos |

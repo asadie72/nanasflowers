@@ -5,7 +5,8 @@
   const PHOTOS = DIMS.map((d, i) => ({ src: `gallery-${String(i+1).padStart(2,"0")}.jpg`, w: d[0], h: d[1] }));
   const N = PHOTOS.length;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const altFor = i => `Nanas Flowers arrangement, photo ${i+1} of ${N}`;
+  const capOf = i => ((window.PHOTOS || [])[i] || {}).cap || "Arrangement";
+  const altFor = i => `${capOf(i)} by Nanas Flowers, photo ${i+1} of ${N}`;
 
   /* ---------- grid ---------- */
   const grid = document.getElementById("g-grid");
@@ -22,7 +23,7 @@
     cur = (i + N) % N;
     const p = PHOTOS[cur];
     lbImg.src = p.src; lbImg.width = p.w; lbImg.height = p.h; lbImg.alt = altFor(cur);
-    lbCount.textContent = `${cur+1} / ${N}`;
+    lbCount.textContent = `${capOf(cur)} · ${cur+1} / ${N}`;
     [cur+1, cur-1].forEach(k => { const im = new Image(); im.src = PHOTOS[(k+N)%N].src; });
   }
   function openLB(i){ lastFocus = document.activeElement; show(i); lb.hidden = false; document.body.classList.add("lb-open"); document.getElementById("lb-close").focus(); setPaused(true, "viewer"); }

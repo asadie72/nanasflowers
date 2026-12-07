@@ -45,10 +45,9 @@
         <a class="btn btn-primary" href="request.html">Request an arrangement</a>
         <a class="btn btn-ghost" href="#plan">Plan an event</a>
       </div>
-      <div class="showcase">
-        <figure><img src="bridal-white-roses.jpg" alt="Bridal bouquet of white roses and blue delphinium" width="960" height="1200"><figcaption>Bridal</figcaption></figure>
-        <figure><img src="gerbera-vase.jpg" alt="Vase of pink gerbera daisies, white mums, green hydrangea and gladiolus in soft window light" width="960" height="1200"><figcaption>Vase arrangement</figcaption></figure>
-        <figure><img src="dahlia-pitcher.jpg" alt="Dahlias, peach roses and calla lilies in a painted pitcher" width="960" height="1200"><figcaption>Seasonal</figcaption></figure>
+      <div class="carousel hero-car" data-set="all" data-interval="3000" role="region" aria-roledescription="carousel" aria-label="Arrangements from the studio">
+        <div class="car-viewport"><div class="car-track"></div></div>
+        <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
       </div>
       <div class="strip" aria-label="Ordering details">
         <div><b>48 hr</b>notice for standard orders</div>
@@ -92,9 +91,11 @@
         <div class="acts"><button class="btn btn-primary" type="button" data-req="Wraps">Request a bouquet</button><a class="btn btn-ghost" href="#cat-wraps">All wrap prices</a></div>
       </div>
       <div class="media">
-        <div class="frame main rv"><img src="pink-gerbera-wrap.jpg" alt="Wrapped bouquet of pink gerbera daisies, roses and carnations in sheer pink paper" loading="lazy" width="960" height="1200"></div>
-        <div class="float tl rv"><small>Example</small><b>Lush wrap</b><span class="p">25+ stems · $85</span></div>
-        <div class="float bl rv d2"><small>Every order</small><b>Handwritten card</b><span class="p">Included</span></div>
+        <div class="carousel sec-car rv" data-set="bouquets" data-interval="4200" role="region" aria-roledescription="carousel" aria-label="Bouquet examples">
+          <div class="car-viewport"><div class="car-track"></div></div>
+          <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
+        </div>
+        <div class="float tl rv d2"><small>Every order</small><b>Handwritten card</b><span class="p">Included</span></div>
       </div>
     </div>
   </section>
@@ -108,14 +109,16 @@
         <ul class="mini">
           <li><span>Classic vase</span><span class="dots"></span><span class="pr">$65</span></li>
           <li><span>Thanksgiving centerpiece</span><span class="dots"></span><span class="pr">$70</span></li>
-          <li><span>Valentine's dozen roses</span><span class="dots"></span><span class="pr">180</span></li>
+          <li><span>Valentine's dozen roses</span><span class="dots"></span><span class="pr">$180</span></li>
         </ul>
         <div class="acts"><button class="btn btn-primary" type="button" data-req="Holidays">Order for a holiday</button><a class="btn btn-ghost" href="#cat-vase-arrangements">Vase prices</a></div>
       </div>
       <div class="media">
-        <div class="frame main rv"><img src="dahlia-pitcher.jpg" alt="Vase arrangement of orange and burgundy dahlias, peach roses and calla lilies in a painted pitcher" loading="lazy" width="960" height="1200"></div>
-        <div class="float tr rv"><small>Example</small><b>Statement vase</b><span class="p">Dahlias, roses, callas</span></div>
-        <div class="float br rv d2"><small>Order by</small><b>Thanksgiving</b><span class="p">1 week ahead</span></div>
+        <div class="carousel sec-car rv" data-set="vases" data-interval="4600" role="region" aria-roledescription="carousel" aria-label="Vase and holiday examples">
+          <div class="car-viewport"><div class="car-track"></div></div>
+          <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
+        </div>
+        <div class="float tr rv d2"><small>Holidays</small><b>Order 1 week ahead</b><span class="p">They sell out</span></div>
       </div>
     </div>
   </section>
@@ -134,9 +137,11 @@
         <div class="acts"><button class="btn btn-primary" type="button" data-req="Weddings">Plan your wedding</button><a class="btn btn-ghost" href="#cat-weddings">Wedding prices</a></div>
       </div>
       <div class="media">
-        <div class="frame main rv"><img src="bridal-white-roses.jpg" alt="Bridal bouquet of white roses and blue delphinium" loading="lazy" width="960" height="1200"></div>
-        <div class="frame small rv"><img src="thistle-boutonniere.jpg" alt="Boutonniere of blue thistle, eucalyptus and veronica wrapped in navy ribbon" loading="lazy" width="960" height="1200"></div>
-        <div class="float tl rv"><small>Example</small><b>Bridal bouquet</b><span class="p">White roses, delphinium</span></div>
+        <div class="carousel sec-car rv" data-set="weddings" data-interval="4400" role="region" aria-roledescription="carousel" aria-label="Wedding examples">
+          <div class="car-viewport"><div class="car-track"></div></div>
+          <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
+        </div>
+        <div class="float tl rv d2"><small>Every wedding</small><b>Starts with a consultation</b><span class="p">Then an itemized proposal</span></div>
       </div>
     </div>
   </section>
@@ -155,9 +160,11 @@
         <div class="acts"><button class="btn btn-primary" type="button" data-req="Special Events">Plan an event</button><a class="btn btn-ghost" href="#cat-special-events">Event prices</a></div>
       </div>
       <div class="media">
-        <div class="frame main rv"><img src="lily-rose-bouquet.jpg" alt="Lush bouquet of red and pink roses, white lilies and trailing greenery" loading="lazy" width="960" height="1200"></div>
-        <div class="float tr rv"><small>Example</small><b>Statement bouquet</b><span class="p">Roses, lilies, greenery</span></div>
-        <div class="float br rv d2"><small>Planning</small><b>Consult + proposal</b><span class="p">Free</span></div>
+        <div class="carousel sec-car rv" data-set="special" data-interval="4800" role="region" aria-roledescription="carousel" aria-label="Event examples">
+          <div class="car-viewport"><div class="car-track"></div></div>
+          <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
+        </div>
+        <div class="float tr rv d2"><small>Planning</small><b>Consult + proposal</b><span class="p">Free</span></div>
       </div>
     </div>
   </section>
@@ -176,9 +183,11 @@
         <div class="acts"><button class="btn btn-primary" type="button" data-req="Funerals">Arrange sympathy flowers</button><a class="btn btn-ghost" href="#cat-funerals">All prices</a></div>
       </div>
       <div class="media">
-        <div class="frame main rv"><img src="sympathy-vase.jpg" alt="Sympathy arrangement of white roses, chrysanthemums, green hydrangea and purple stock in a glass vase" loading="lazy" width="960" height="1200"></div>
-        <div class="float tl rv"><small>Example</small><b>Sympathy vase</b><span class="p">For the family home · $85</span></div>
-        <div class="float bl rv d2"><small>We handle</small><b>Delivery to the service</b><span class="p">Timed with the funeral home</span></div>
+        <div class="carousel sec-car rv" data-set="sympathy" data-interval="5000" role="region" aria-roledescription="carousel" aria-label="Sympathy examples">
+          <div class="car-viewport"><div class="car-track"></div></div>
+          <div class="car-ui"><button class="car-btn" type="button" data-dir="-1" aria-label="Previous arrangement">←</button><span class="car-count">1 / 1</span><button class="car-btn" type="button" data-dir="1" aria-label="Next arrangement">→</button></div>
+        </div>
+        <div class="float tl rv d2"><small>We handle</small><b>Delivery to the service</b><span class="p">Timed with the funeral home</span></div>
       </div>
     </div>
   </section>
@@ -330,5 +339,7 @@
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="settings.js"></script>
 <script src="main.js"></script>
+<script src="photos.js"></script>
+<script src="carousel.js"></script>
 </body>
 </html>
